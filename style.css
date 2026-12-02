@@ -297,7 +297,8 @@ footer {
 /* DATA VISUALIZATION & ALGORITHMIC IDENTITY */
 
 #data-visualization .scraping-image,
-#algorithmic-identity .scraping-image {
+#algorithmic-identity .scraping-image,
+#plant-switching .scraping-image {
     margin-top: 30px;
 }
 
@@ -309,4 +310,12 @@ footer {
     max-width: 1200px;
     margin-left: auto;
     margin-right: auto;
+}
+
+/* PLANT SWITCHING IMAGE SIZE */
+
+#plant-switching .scraping-image img {
+    width: 35%;
+    max-width: 400px;
+    height: auto;
 }
